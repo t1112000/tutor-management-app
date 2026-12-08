@@ -49,7 +49,7 @@ export default function BottomNav() {
                 key={href}
                 href={href}
                 aria-label={label}
-                className="relative z-10 flex flex-1 min-w-0 flex-col items-center justify-center gap-0.5"
+                className="dashboard-nav-focus relative z-10 flex min-h-11 flex-1 min-w-0 flex-col items-center justify-center gap-0.5 rounded-xl"
               >
                 <div
                   className={cn(

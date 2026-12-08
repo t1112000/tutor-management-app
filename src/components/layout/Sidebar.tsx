@@ -54,7 +54,7 @@ export default function Sidebar({ user }: SidebarProps) {
           </div>
           <button
             onClick={toggle}
-            className="w-7 h-7 rounded-lg flex items-center justify-center text-[#A87888] hover:bg-primary/10 transition-colors shrink-0"
+            className="dashboard-nav-focus w-7 h-7 rounded-lg flex items-center justify-center text-[#A87888] hover:bg-primary/10 transition-colors shrink-0"
             title="Thu gọn"
           >
             <ChevronLeft size={16} />
@@ -64,7 +64,7 @@ export default function Sidebar({ user }: SidebarProps) {
         <button
           onClick={toggle}
           title="Mở rộng"
-          className="h-16 w-full flex items-center justify-center border-b border-border shrink-0 transition-colors hover:bg-[rgba(232,120,138,0.06)]"
+          className="dashboard-nav-focus h-16 w-full flex items-center justify-center border-b border-border shrink-0 transition-colors hover:bg-[rgba(232,120,138,0.06)]"
         >
           <Image src="/logo-myclass.webp" alt="MyClass" width={36} height={36} className="rounded-lg shrink-0" />
         </button>
@@ -83,7 +83,7 @@ export default function Sidebar({ user }: SidebarProps) {
               href={href}
               title={label}
               className={cn(
-                "flex items-center rounded-xl transition-colors",
+                "dashboard-nav-focus flex items-center rounded-xl transition-colors",
                 expanded ? "gap-2.5 px-3 py-2 w-full" : "justify-center w-10 h-10",
                 isActive
                   ? "bg-primary/10 text-primary font-semibold"
@@ -102,7 +102,7 @@ export default function Sidebar({ user }: SidebarProps) {
         {!expanded && (
           <button
             onClick={toggle}
-            className="w-full py-3 flex items-center justify-center text-[#A87888] hover:bg-primary/10 transition-colors border-b border-border"
+            className="dashboard-nav-focus w-full py-3 flex items-center justify-center text-[#A87888] hover:bg-primary/10 transition-colors border-b border-border"
             title="Mở rộng"
           >
             <ChevronRight size={16} />
@@ -129,7 +129,7 @@ export default function Sidebar({ user }: SidebarProps) {
               <button
                 onClick={signOut}
                 disabled={signingOut}
-                className="w-7 h-7 rounded-lg flex items-center justify-center text-[#A87888] hover:bg-red-50 hover:text-red-400 transition-colors shrink-0 disabled:opacity-50"
+                className="dashboard-nav-focus w-7 h-7 rounded-lg flex items-center justify-center text-[#A87888] hover:bg-red-50 hover:text-red-400 transition-colors shrink-0 disabled:opacity-50"
                 title="Đăng xuất"
               >
                 <LogOut size={15} />
@@ -141,7 +141,7 @@ export default function Sidebar({ user }: SidebarProps) {
           <button
             onClick={signOut}
             disabled={signingOut}
-            className="w-full py-2.5 flex items-center justify-center text-[#A87888] hover:bg-red-50 hover:text-red-400 transition-colors border-t border-border disabled:opacity-50"
+            className="dashboard-nav-focus w-full py-2.5 flex items-center justify-center text-[#A87888] hover:bg-red-50 hover:text-red-400 transition-colors border-t border-border disabled:opacity-50"
             title="Đăng xuất"
           >
             <LogOut size={15} />

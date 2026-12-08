@@ -54,6 +54,14 @@
   }
 }
 
+@layer components {
+  .dashboard-nav-focus:focus-visible {
+    /* An inset outline stays visible inside the scrollable/collapsed sidebar. */
+    outline: 2px solid hsl(var(--secondary-foreground));
+    outline-offset: -2px;
+  }
+}
+
 @layer utilities {
   .pb-safe {
     padding-bottom: env(safe-area-inset-bottom);
